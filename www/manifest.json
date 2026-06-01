@@ -1,0 +1,9 @@
+{
+  "name": "JaiChess Ultimate",
+  "short_name": "JaiChess",
+  "description": "JaiChess Ultimate PWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1026",
+  "theme_color": "#d4af37"
+}
